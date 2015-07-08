@@ -48,19 +48,21 @@ The game will feature several panels that are randomly cycled through to have a 
 
 ### Week 2 (7/13 - 7/17/2015) - _finishing a playable build_
 * Enemies AI
+* Boss battle every 10 panels, difficulty ramps up after every boss
 * Implement Character Death - when enemies die, coins come out
 
 ### Week 3 (7/20 - 7/24/2015)
+* Feedback and play testing
 * Scene design -- randomly decided to an extent
 * Save user data -- how many coins collected in each level
 
 ### Week 4 (7/27 - 7/31/2015) - _finishing core gameplay_
-* Refine scenes -- test
+* Refine scenes -- play test
 * Store - increase damage/speed of gun, jump height and speed of hero
 
 ### Week 5 (8/3 - 8/7/2015)
 * Polish transitions between scenes
-* Refine scenes - test
+* Refine scenes - play test
 
 ### Week 6 (8/10 - 8/14/2015) - _finishing the polish_
 * HighScores of distance, coins, and enemies defeated.
