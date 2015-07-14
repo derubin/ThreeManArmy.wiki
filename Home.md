@@ -40,16 +40,16 @@ In order to limit memory usage, only the previous panel or two will be saved, li
 
 ## MVP Milestones
 ### Week 3 (7/6 - 7/10/2015)
-* Implement platformer physics
+* Implement platformer physics -- DONE
   * Add gravity to all entities/objects
   * Hero movement
     * Left/Right
     * Jump
     * Shoot
-* Control scheme for player
+* Control scheme for player -- DONE
 
 ### Week 4 (7/13 - 7/17/2015) - _finishing a playable build_
-* Enemies AI
+* Enemies AI  -- Generalize to apply to all enemies (IN PROGRESS)
 * Boss battle every 10 panels, difficulty ramps up after every boss
 * Implement Character Death - when enemies die, coins come out
 
