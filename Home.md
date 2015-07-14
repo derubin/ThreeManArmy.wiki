@@ -50,7 +50,7 @@ In order to limit memory usage, only the previous panel or two will be saved, li
 
 ### Week 4 (7/13 - 7/17/2015) - _finishing a playable build_
 * Enemies AI  -- Generalize to apply to all enemies (IN PROGRESS)
-* Boss battle every 10 panels, difficulty ramps up after every boss
+* Boss battle every few panels - start with two, increase when further developed
 * Implement Character Death - when enemies die, coins come out
 
 ### Week 5 (7/20 - 7/24/2015)
