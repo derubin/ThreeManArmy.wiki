@@ -52,13 +52,14 @@ In order to limit memory usage, only the previous panel or two will be saved, li
 * implement changes from one-on-one
 * Enemies AI  -- Generalize to apply to all enemies (IN PROGRESS)
 * Implement Character Death - when enemies die
-* Get Boss battle mechanic working (revisit when further developed)
+* Scrolling and repeating scenes
 
 ### Week 5 (7/20 - 7/24/2015)
 * Feedback and play testing
 * Panel design -- randomly decided to an extent
 * Save user data -- how many coins collected in each level
 * When enemies die, coins come out
+* Get Boss battle mechanic working (revisit when further developed)
 
 ### Week 6 (7/27 - 7/31/2015) - _finishing core gameplay_
 * Refine scenes -- play test
